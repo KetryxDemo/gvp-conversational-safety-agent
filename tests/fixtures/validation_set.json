@@ -1,0 +1,1006 @@
+{
+ "locked": true,
+ "model_version": "csa-model 1.0.0",
+ "records": [
+  {
+   "id": "VS-001",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-002",
+   "text": "This is a caller from the Orvexa support line. I started Orvexa recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-003",
+   "text": "This is a caller from the Velantra support line. My father started Velantra recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-004",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-005",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-006",
+   "text": "This is a caller from the Orvexa support line. My wife started Orvexa recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-007",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-008",
+   "text": "This is a caller from the Dulcimab support line. My father started Dulcimab recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-009",
+   "text": "This is a caller from the Velantra support line. I started Velantra recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-010",
+   "text": "This is a caller from the Velantra support line. My husband started Velantra recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-011",
+   "text": "This is a caller from the Velantra support line. My mother started Velantra recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-012",
+   "text": "This is a caller from the Dulcimab support line. I started Dulcimab recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-013",
+   "text": "This is a caller from the Velantra support line. My son started Velantra recently and noticed bruising.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-014",
+   "text": "This is a caller from the Renzapine support line. My mother started Renzapine recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-015",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-016",
+   "text": "This is a caller from the Renzapine support line. The patient started Renzapine recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-017",
+   "text": "This is a caller from the Velantra support line. My mother started Velantra recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-018",
+   "text": "This is a caller from the Orvexa support line. My mother started Orvexa recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-019",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-020",
+   "text": "This is a caller from the Velantra support line. My son started Velantra recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-021",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and started vomiting.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-022",
+   "text": "This is a caller from the Velantra support line. My father started Velantra recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-023",
+   "text": "This is a caller from the Orvexa support line. My son started Orvexa recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-024",
+   "text": "This is a caller from the Velantra support line. My son started Velantra recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-025",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had a fever.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-026",
+   "text": "This is a caller from the Orvexa support line. My wife started Orvexa recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-027",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-028",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-029",
+   "text": "This is a caller from the Orvexa support line. My son started Orvexa recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-030",
+   "text": "This is a caller from the Velantra support line. My mother started Velantra recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-031",
+   "text": "This is a caller from the Velantra support line. The patient started Velantra recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-032",
+   "text": "This is a caller from the Renzapine support line. My mother started Renzapine recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-033",
+   "text": "This is a caller from the Velantra support line. My husband started Velantra recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-034",
+   "text": "This is a caller from the Renzapine support line. The patient started Renzapine recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-035",
+   "text": "This is a caller from the Orvexa support line. My husband started Orvexa recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-036",
+   "text": "This is a caller from the Velantra support line. My son started Velantra recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-037",
+   "text": "This is a caller from the Orvexa support line. I started Orvexa recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-038",
+   "text": "This is a caller from the Renzapine support line. I started Renzapine recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-039",
+   "text": "This is a caller from the Orvexa support line. The patient started Orvexa recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-040",
+   "text": "This is a caller from the Velantra support line. My husband started Velantra recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-041",
+   "text": "This is a caller from the Orvexa support line. The patient started Orvexa recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-042",
+   "text": "This is a caller from the Dulcimab support line. I started Dulcimab recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-043",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-044",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-045",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-046",
+   "text": "This is a caller from the Dulcimab support line. My mother started Dulcimab recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-047",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-048",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-049",
+   "text": "This is a caller from the Velantra support line. My wife started Velantra recently and had a fever.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-050",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-051",
+   "text": "This is a caller from the Orvexa support line. My wife started Orvexa recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-052",
+   "text": "This is a caller from the Velantra support line. My wife started Velantra recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-053",
+   "text": "This is a caller from the Orvexa support line. My son started Orvexa recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-054",
+   "text": "This is a caller from the Orvexa support line. My mother started Orvexa recently and noticed bruising.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-055",
+   "text": "This is a caller from the Dulcimab support line. My mother started Dulcimab recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-056",
+   "text": "This is a caller from the Orvexa support line. My son started Orvexa recently and had a fever.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-057",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-058",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and started vomiting.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-059",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-060",
+   "text": "This is a caller from the Velantra support line. My wife started Velantra recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-061",
+   "text": "This is a caller from the Dulcimab support line. My husband started Dulcimab recently and started vomiting.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-062",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-063",
+   "text": "This is a caller from the Dulcimab support line. My wife started Dulcimab recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-064",
+   "text": "This is a caller from the Dulcimab support line. My father started Dulcimab recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-065",
+   "text": "This is a caller from the Orvexa support line. I started Orvexa recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-066",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-067",
+   "text": "This is a caller from the Renzapine support line. My wife started Renzapine recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-068",
+   "text": "This is a caller from the Velantra support line. My father started Velantra recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-069",
+   "text": "This is a caller from the Velantra support line. My father started Velantra recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-070",
+   "text": "This is a caller from the Renzapine support line. The patient started Renzapine recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-071",
+   "text": "This is a caller from the Velantra support line. My husband started Velantra recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-072",
+   "text": "This is a caller from the Renzapine support line. My mother started Renzapine recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-073",
+   "text": "This is a caller from the Dulcimab support line. My wife started Dulcimab recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-074",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-075",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-076",
+   "text": "This is a caller from the Renzapine support line. My wife started Renzapine recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-077",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-078",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-079",
+   "text": "This is a caller from the Dulcimab support line. My mother started Dulcimab recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-080",
+   "text": "This is a caller from the Velantra support line. My father started Velantra recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-081",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-082",
+   "text": "This is a caller from the Velantra support line. I started Velantra recently and had a fever.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-083",
+   "text": "This is a caller from the Orvexa support line. My son started Orvexa recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-084",
+   "text": "This is a caller from the Dulcimab support line. I started Dulcimab recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-085",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-086",
+   "text": "This is a caller from the Orvexa support line. I started Orvexa recently and was hospitalized.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-087",
+   "text": "This is a caller from the Renzapine support line. The patient started Renzapine recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-088",
+   "text": "This is a caller from the Renzapine support line. My mother started Renzapine recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-089",
+   "text": "This is a caller from the Renzapine support line. I started Renzapine recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-090",
+   "text": "This is a caller from the Dulcimab support line. My mother started Dulcimab recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-091",
+   "text": "This is a caller from the Dulcimab support line. My wife started Dulcimab recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-092",
+   "text": "This is a caller from the Renzapine support line. I started Renzapine recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-093",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-094",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-095",
+   "text": "This is a caller from the Dulcimab support line. I started Dulcimab recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-096",
+   "text": "This is a caller from the Orvexa support line. The patient started Orvexa recently and had shortness of breath.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-097",
+   "text": "This is a caller from the Velantra support line. I started Velantra recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-098",
+   "text": "This is a caller from the Dulcimab support line. My husband started Dulcimab recently and had an allergic reaction.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-099",
+   "text": "This is a caller from the Velantra support line. My mother started Velantra recently and had chest pain.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-100",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-101",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-102",
+   "text": "This is a caller from the Orvexa support line. I started Orvexa recently and noticed bruising.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-103",
+   "text": "This is a caller from the Dulcimab support line. My father started Dulcimab recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-104",
+   "text": "This is a caller from the Dulcimab support line. My son started Dulcimab recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-105",
+   "text": "This is a caller from the Dulcimab support line. My husband started Dulcimab recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-106",
+   "text": "This is a caller from the Velantra support line. My son started Velantra recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-107",
+   "text": "This is a caller from the Dulcimab support line. My husband started Dulcimab recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-108",
+   "text": "This is a caller from the Velantra support line. I started Velantra recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-109",
+   "text": "This is a caller from the Renzapine support line. My husband started Renzapine recently and developed hives.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-110",
+   "text": "This is a caller from the Dulcimab support line. My father started Dulcimab recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-111",
+   "text": "This is a caller from the Renzapine support line. My son started Renzapine recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-112",
+   "text": "This is a caller from the Dulcimab support line. My father started Dulcimab recently and noticed bruising.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-113",
+   "text": "This is a caller from the Dulcimab support line. I started Dulcimab recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-114",
+   "text": "This is a caller from the Velantra support line. My mother started Velantra recently and fainted at work.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-115",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and had heart palpitations.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-116",
+   "text": "This is a caller from the Dulcimab support line. The patient started Dulcimab recently and had bad nausea.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-117",
+   "text": "This is a caller from the Orvexa support line. My father started Orvexa recently and felt dizzy.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-118",
+   "text": "This is a caller from the Renzapine support line. My father started Renzapine recently and had a seizure.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-119",
+   "text": "This is a caller from the Orvexa support line. My wife started Orvexa recently and got a rash.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-120",
+   "text": "This is a caller from the Velantra support line. My husband started Velantra recently and had blurred vision.",
+   "label_ae": true
+  },
+  {
+   "id": "VS-121",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1000.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-122",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1001.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-123",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1002.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-124",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1003.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-125",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1004.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-126",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1005.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-127",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1006.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-128",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1007.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-129",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1008.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-130",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1009.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-131",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1010.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-132",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1011.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-133",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1012.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-134",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1013.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-135",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1014.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-136",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1015.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-137",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1016.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-138",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1017.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-139",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1018.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-140",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1019.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-141",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1020.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-142",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1021.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-143",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1022.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-144",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1023.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-145",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1024.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-146",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1025.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-147",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1026.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-148",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1027.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-149",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1028.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-150",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1029.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-151",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1030.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-152",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1031.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-153",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1032.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-154",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1033.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-155",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1034.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-156",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1035.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-157",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1036.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-158",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1037.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-159",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1038.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-160",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1039.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-161",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1040.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-162",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1041.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-163",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1042.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-164",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1043.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-165",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1044.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-166",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1045.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-167",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1046.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-168",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1047.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-169",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1048.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-170",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1049.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-171",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1050.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-172",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1051.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-173",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1052.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-174",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1053.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-175",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1054.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-176",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1055.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-177",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1056.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-178",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1057.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-179",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1058.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-180",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1059.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-181",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1060.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-182",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1061.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-183",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1062.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-184",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1063.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-185",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1064.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-186",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1065.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-187",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1066.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-188",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1067.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-189",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1068.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-190",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1069.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-191",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1070.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-192",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1071.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-193",
+   "text": "Caller wants to know when the next Velantra refill ships. No health complaints were mentioned. Ref 1072.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-194",
+   "text": "Caller asked about copay assistance for Orvexa. No health complaints were mentioned. Ref 1073.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-195",
+   "text": "Caller needs a new Dulcimab sharps container. No health complaints were mentioned. Ref 1074.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-196",
+   "text": "Caller asked how to store Renzapine while travelling. No health complaints were mentioned. Ref 1075.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-197",
+   "text": "Caller wanted to update the delivery address for Velantra. No health complaints were mentioned. Ref 1076.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-198",
+   "text": "Caller asked whether Orvexa can be taken with food. No health complaints were mentioned. Ref 1077.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-199",
+   "text": "Caller reported that the Dulcimab box arrived with damaged packaging. No health complaints were mentioned. Ref 1078.",
+   "label_ae": false
+  },
+  {
+   "id": "VS-200",
+   "text": "Caller asked to enrol a caregiver for Renzapine reminders. No health complaints were mentioned. Ref 1079.",
+   "label_ae": false
+  }
+ ]
+}

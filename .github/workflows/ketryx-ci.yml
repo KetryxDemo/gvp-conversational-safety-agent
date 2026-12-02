@@ -1,0 +1,47 @@
+name: OQ verification -> Ketryx
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Ketryx version ID (KXVSN...) to report against
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  oq:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install test dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run automated OQ suite (pytest-bdd -> Cucumber JSON)
+        run: |
+          mkdir -p reports
+          pytest --cucumberjson=reports/oq-cucumber.json --junitxml=reports/oq-junit.xml
+
+      - name: Normalise Cucumber JSON for Ketryx
+        if: always()
+        run: python scripts/normalize_cucumber.py reports/oq-cucumber.json system/
+
+      - name: Report OQ executions to Ketryx
+        if: always()
+        uses: Ketryx/ketryx-github-action@v1
+        with:
+          ketryx-url: https://demo.ketryx.com
+          project: ${{ vars.KETRYX_PROJECT_ID }}
+          version: ${{ inputs.version || vars.KETRYX_VERSION_ID }}
+          api-key: ${{ secrets.KETRYX_API_KEY }}
+          build-name: csa-oq-automated
+          test-cucumber-path: reports/oq-cucumber.json
