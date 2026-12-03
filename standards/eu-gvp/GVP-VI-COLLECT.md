@@ -15,5 +15,8 @@ The MAH must have systems to collect and record every report of a suspected adve
 
 ### Rationale
 
-Paraphrased clause summary from EU Good Pharmacovigilance Practices, Module VI (management and reporting of adverse reactions), maintained as a compliance-framework requirement. Consult the source
-document for the authoritative text.
+Paraphrased clause summary from EU Good Pharmacovigilance Practices, Module VI (management and reporting of adverse reactions), maintained as a compliance-framework requirement. Consult the source document for the authoritative text.
+
+### Source section
+
+GVP Module VI, section VI.B.1 (collection of reports).
